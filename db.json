@@ -1,415 +1,1277 @@
-{
-  "packages": [
-    {
-      "id": 1,
-      "title": "Magical Manali Retreat",
-      "location": "Manali, Himachal Pradesh",
-      "region": "North",
-      "duration": "5 Days / 4 Nights",
-      "price": 18999,
-      "rating": 4.8,
-      "featured": true,
-      "category": "domestic",
-      "subCategory": "mountain",
-      "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800&q=80",
-      "description": "Experience the snow-capped mountains, adventure sports, and serene valleys of Manali with our curated package."
-    },
-    {
-      "id": 2,
-      "title": "Goa Beach Paradise",
-      "location": "Goa",
-      "region": "West",
-      "duration": "4 Days / 3 Nights",
-      "price": 15499,
-      "rating": 4.7,
-      "featured": true,
-      "category": "domestic",
-      "subCategory": "beach",
-      "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80",
-      "description": "Relax on pristine beaches, enjoy water sports, and explore the vibrant nightlife of Goa."
-    },
-    {
-      "id": 3,
-      "title": "Royal Rajasthan Tour",
-      "location": "Jaipur, Udaipur, Jodhpur",
-      "region": "East",
-      "duration": "7 Days / 6 Nights",
-      "price": 32999,
-      "rating": 4.9,
-      "featured": false,
-      "category": "domestic",
-      "subCategory": "heritage",
-      "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?w=800&q=80",
-      "description": "Immerse yourself in the royal heritage, magnificent forts, and colorful culture of Rajasthan."
-    },
-    {
-      "id": 4,
-      "title": "Dubai Luxury Experience",
-      "location": "Dubai, UAE",
-      "region": "International",
-      "duration": "5 Days / 4 Nights",
-      "price": 54999,
-      "rating": 4.7,
-      "featured": true,
-      "category": "international",
-      "subCategory": "city",
-      "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80",
-      "description": "Experience luxury shopping, iconic landmarks, and world-class entertainment in Dubai."
-    },
-    {
-      "id": 5,
-      "title": "Bali Island Getaway",
-      "location": "Bali, Indonesia",
-      "region": "International",
-      "duration": "6 Days / 5 Nights",
-      "price": 48999,
-      "rating": 4.8,
-      "featured": false,
-      "category": "international",
-      "subCategory": "island",
-      "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80",
-      "description": "Discover tropical beaches, ancient temples, and vibrant culture in the Island of Gods."
-    },
-    {
-      "id": 6,
-      "title": "Coorg Coffee Trails",
-      "location": "Coorg, Karnataka",
-      "region": "South",
-      "duration": "2 Days / 1 Night",
-      "price": 8999,
-      "rating": 4.5,
-      "featured": false,
-      "category": "weekend",
-      "subCategory": "nature",
-      "image": "https://images.unsplash.com/photo-1596328801938-166299d638df?w=800&q=80",
-      "description": "A quick recharge in the 'Scotland of India' amidst coffee plantations."
-    },
-    {
-      "id": 7,
-      "title": "Lonavala Monsoon Magic",
-      "location": "Lonavala, Maharashtra",
-      "region": "West",
-      "duration": "2 Days / 1 Night",
-      "price": 6999,
-      "rating": 4.4,
-      "featured": true,
-      "category": "weekend",
-      "subCategory": "nature",
-      "image": "https://images.unsplash.com/photo-1570275239925-4af0aa93a0dc?w=800&q=80",
-      "description": "The perfect weekend getaway from Mumbai or Pune, especially in the rains."
-    },
-    {
-      "id": 8,
-      "title": "Swiss Alps Dream",
-      "location": "Zurich, Switzerland",
-      "region": "International",
-      "duration": "7 Days / 6 Nights",
-      "price": 145999,
-      "rating": 5,
-      "featured": true,
-      "category": "international",
-      "subCategory": "mountain",
-      "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800&q=80",
-      "description": "Snow, chocolates, and the most breathtaking alps you will ever see."
-    },
-    {
-      "id": 9,
-      "title": "Rishikesh Rafting",
-      "location": "Rishikesh, Uttarakhand",
-      "region": "North",
-      "duration": "3 Days / 2 Nights",
-      "price": 12999,
-      "rating": 4.6,
-      "featured": false,
-      "category": "weekend",
-      "subCategory": "adventure",
-      "image": "https://images.unsplash.com/photo-1591523456860-23f2f8423f46?w=800&q=80",
-      "description": "Adventure awaits in the Yoga capital of the world."
-    },
-    {
-      "id": 10,
-      "title": "Munnar Hills & Tea",
-      "location": "Munnar, Kerala",
-      "region": "South",
-      "duration": "4 Days / 3 Nights",
-      "price": 16999,
-      "rating": 4.7,
-      "featured": true,
-      "category": "domestic",
-      "subCategory": "mountain",
-      "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800&q=80",
-      "description": "Breathtaking tea gardens, misty hills, and serene waterfalls in God's Own Country."
-    },
-    {
-      "id": 11,
-      "title": "Pondicherry French Vibes",
-      "location": "Pondicherry",
-      "region": "South",
-      "duration": "3 Days / 2 Nights",
-      "price": 12499,
-      "rating": 4.5,
-      "featured": true,
-      "category": "domestic",
-      "subCategory": "beach",
-      "image": "https://images.unsplash.com/photo-1582556369527-4639e3ec0493?w=800&q=80",
-      "description": "Explore the French Quarter, pristine beaches, and spiritual vibes of Auroville."
-    },
-    {
-      "id": 12,
-      "title": "Ooty - Queen of Hills",
-      "location": "Ooty, Tamil Nadu",
-      "region": "South",
-      "duration": "3 Days / 2 Nights",
-      "price": 11999,
-      "rating": 4.6,
-      "featured": false,
-      "category": "domestic",
-      "subCategory": "mountain",
-      "image": "https://images.unsplash.com/photo-1548691924-1185012e5246?w=800&q=80",
-      "description": "Ride the heritage toy train and enjoy the cool climate of the Nilgiris."
-    },
-    {
-      "id": 13,
-      "title": "Darjeeling Himalayan Special",
-      "location": "Darjeeling, West Bengal",
-      "region": "East",
-      "duration": "4 Days / 3 Nights",
-      "price": 13999,
-      "rating": 4.7,
-      "featured": true,
-      "category": "domestic",
-      "subCategory": "mountain",
-      "image": "https://images.unsplash.com/photo-1544634076-a90160bd7b92?w=800&q=80",
-      "description": "Witness the sunrise over Kanchenjunga and explore the world-famous tea gardens."
-    },
-    {
-      "id": 14,
-      "title": "Sikkim - Organic Kingdom",
-      "location": "Gangtok, Sikkim",
-      "region": "East",
-      "duration": "5 Days / 4 Nights",
-      "price": 20999,
-      "rating": 4.8,
-      "featured": true,
-      "category": "domestic",
-      "subCategory": "mountain",
-      "image": "https://images.unsplash.com/photo-1622306778401-205e4fa42c8d?w=800&q=80",
-      "description": "Explore pristine lakes, monasteries, and breathtaking landscapes."
-    },
-    {
-      "id": 15,
-      "title": "Kolkata Cultural Walk",
-      "location": "Kolkata, West Bengal",
-      "region": "East",
-      "duration": "3 Days / 2 Nights",
-      "price": 8999,
-      "rating": 4.4,
-      "featured": false,
-      "category": "domestic",
-      "subCategory": "heritage",
-      "image": "https://images.unsplash.com/photo-1558431382-27e30314225d?w=800&q=80",
-      "description": "Experience the City of Joy, with its colonial architecture, art, and food."
-    },
-    {
-      "id": 16,
-      "title": "Andaman Beach Bliss",
-      "location": "Havelock Island, Andaman",
-      "region": "South",
-      "duration": "6 Days / 5 Nights",
-      "price": 42999,
-      "rating": 4.9,
-      "featured": true,
-      "category": "domestic",
-      "subCategory": "beach",
-      "image": "https://images.unsplash.com/photo-1589979481223-deb8d3092588?w=800&q=80",
-      "description": "Turquoise waters, white sands, and vibrant coral reefs await you."
-    },
-    {
-      "id": 17,
-      "title": "Leh Ladakh Bike Expedition",
-      "location": "Leh, Ladakh",
-      "region": "North",
-      "duration": "8 Days / 7 Nights",
-      "price": 29999,
-      "rating": 4.9,
-      "featured": true,
-      "category": "domestic",
-      "subCategory": "adventure",
-      "image": "https://images.unsplash.com/photo-1580231523298-2953282b0e43?w=800&q=80",
-      "description": "The ultimate adventure trip through the highest motorable roads in the world."
-    },
-    {
-      "id": 18,
-      "title": "Agra & Taj Mahal",
-      "location": "Agra, Uttar Pradesh",
-      "region": "North",
-      "duration": "2 Days / 1 Night",
-      "price": 6999,
-      "rating": 4.6,
-      "featured": false,
-      "category": "domestic",
-      "subCategory": "heritage",
-      "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=800&q=80",
-      "description": "Witness the beauty of the Taj Mahal, one of the Seven Wonders of the World."
-    },
-    {
-      "id": 19,
-      "title": "Rann of Kutch - White Desert",
-      "location": "Kutch, Gujarat",
-      "region": "West",
-      "duration": "4 Days / 3 Nights",
-      "price": 18499,
-      "rating": 4.7,
-      "featured": true,
-      "category": "domestic",
-      "subCategory": "desert",
-      "image": "https://images.unsplash.com/photo-1549643666-419f9f8e42f9?w=800&q=80",
-      "description": "Experience the surreal white salt desert and the vibrant Rann Utsav."
-    }
-  ],
-  "gallery": [
-    {
-      "id": 1,
-      "year": 2026,
-      "title": "New Year in Paris",
-      "image": "https://images.unsplash.com/photo-1499856871940-a09627c6d7db?w=800&q=80"
-    },
-    {
-      "id": 2,
-      "year": 2026,
-      "title": "Maldives Summer",
-      "image": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=800&q=80"
-    },
-    {
-      "id": 3,
-      "year": 2025,
-      "title": "Himalayan Trek",
-      "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80"
-    },
-    {
-      "id": 4,
-      "year": 2025,
-      "title": "Goa Carnival",
-      "image": "https://images.unsplash.com/photo-1590766940555-1f49a71a5cbf?w=800&q=80"
-    },
-    {
-      "id": 5,
-      "year": 2024,
-      "title": "Kyoto Cherry Blossoms",
-      "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80"
-    },
-    {
-      "id": 6,
-      "year": 2024,
-      "title": "African Safari",
-      "image": "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80"
-    },
-    {
-      "id": 7,
-      "year": 2023,
-      "title": "Australian Outback",
-      "image": "https://images.unsplash.com/photo-1529108190281-9a4f620bc2d8?w=800&q=80"
-    },
-    {
-      "id": 8,
-      "year": 2023,
-      "title": "Dubai Shopping Fest",
-      "image": "https://images.unsplash.com/photo-1518684079-3c830dcef090?w=800&q=80"
-    },
-    {
-      "id": 9,
-      "year": 2022,
-      "title": "Ladakh Bike Trip",
-      "image": "https://images.unsplash.com/photo-1580231523298-2953282b0e43?w=800&q=80"
-    }
-  ],
-  "blogs": [
-    {
-      "id": 1,
-      "title": "Top 10 Hidden Gems in India",
-      "author": "Rahul Verma",
-      "date": "2026-01-10",
-      "summary": "Discover the unexplored beauty of India with our list of top 10 hidden gems.",
-      "image": "https://images.unsplash.com/photo-1532375810709-75b1da00537c?w=800&q=80",
-      "content": "Full article content goes here..."
-    },
-    {
-      "id": 2,
-      "title": "Why You Must Visit Switzerland Once",
-      "author": "Sarah Jones",
-      "date": "2025-12-15",
-      "summary": "From chocolate trains to alpine peaks, here's why Switzerland is a must-visit.",
-      "image": "https://images.unsplash.com/photo-1527668752968-14dc70a27c73?w=800&q=80",
-      "content": "Full article content goes here..."
-    },
-    {
-      "id": 3,
-      "title": "Solo Travel: A Beginner's Guide",
-      "author": "Amit Kumar",
-      "date": "2025-11-20",
-      "summary": "Tips and tricks for your first solo adventure. Stay safe and have fun!",
-      "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80",
-      "content": "Full article content goes here..."
-    }
-  ],
-  "enquiries": [],
-  "categories": [
-    {
-      "id": 1,
-      "name": "Weekend",
-      "description": "Quick getaways",
-      "image": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=800&q=80",
-      "packageCount": 12
-    },
-    {
-      "id": 2,
-      "name": "Domestic",
-      "description": "Explore India",
-      "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&q=80",
-      "packageCount": 24
-    },
-    {
-      "id": 3,
-      "name": "International",
-      "description": "World Tour",
-      "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80",
-      "packageCount": 18
-    }
-  ],
-  "bookings": [
-    {
-      "id": 1768741322394,
-      "packageId": 1,
-      "packageTitle": "Magical Manali Retreat",
-      "firstName": "Farhan",
-      "lastName": "Anasari",
-      "email": "rifhan786@gmaill.com",
-      "phone": "9919361544",
-      "date": "2026-01-24",
-      "travelers": "4",
-      "cardNumber": "",
-      "expiry": "",
-      "cvv": "",
-      "totalAmount": 75996,
-      "bookingDate": "2026-01-18T13:02:02.394Z",
-      "status": "Confirmed"
-    },
-    {
-      "id": 1768741325854,
-      "packageId": 1,
-      "packageTitle": "Magical Manali Retreat",
-      "firstName": "Farhan",
-      "lastName": "Anasari",
-      "email": "rifhan786@gmaill.com",
-      "phone": "9919361544",
-      "date": "2026-01-24",
-      "travelers": "4",
-      "cardNumber": "",
-      "expiry": "",
-      "cvv": "",
-      "totalAmount": 75996,
-      "bookingDate": "2026-01-18T13:02:05.854Z",
-      "status": "Confirmed"
-    }
-  ]
-}
+  {
+    "packages": [
+      {
+        "id": 21,
+        "title": "Magical Manali Retreat",
+        "location": "Manali, Himachal Pradesh",
+        "region": "North",
+        "duration": "5 Days / 4 Nights",
+        "price": 18999,
+        "rating": 4.8,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "mountain",
+        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800&q=80",
+        "description": "Experience the snow-capped mountains, adventure sports, and serene valleys of Manali with our curated package."
+      },
+      {
+        "id": 22,
+        "title": "Goa Beach Paradise",
+        "location": "North Goa, Goa",
+        "region": "West",
+        "duration": "4 Days / 3 Nights",
+        "price": 12999,
+        "rating": 4.5,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "beach",
+        "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80",
+        "description": "Sun, sand, and sea await you at Goa's most beautiful beaches with nightlife and water sports."
+      },
+      {
+        "id": 23,
+        "title": "Kerala Backwaters Escape",
+        "location": "Alleppey, Kerala",
+        "region": "South",
+        "duration": "3 Days / 2 Nights",
+        "price": 15999,
+        "rating": 4.7,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "backwaters",
+        "image": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=800&q=80",
+        "description": "Cruise through serene backwaters in traditional houseboats amidst lush greenery and peaceful surroundings."
+      },
+      {
+        "id": 24,
+        "title": "Rajasthan Royal Experience",
+        "location": "Jaipur, Rajasthan",
+        "region": "North",
+        "duration": "6 Days / 5 Nights",
+        "price": 24999,
+        "rating": 4.9,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "cultural",
+        "image": "https://images.unsplash.com/photo-1524307875964-4c93d5c97229?w=800&q=80",
+        "description": "Live like royalty with palace stays, camel safaris, and cultural shows in the land of kings."
+      },
+      {
+        "id": 25,
+        "title": "Ladakh Adventure Expedition",
+        "location": "Leh, Ladakh",
+        "region": "North",
+        "duration": "7 Days / 6 Nights",
+        "price": 32999,
+        "rating": 4.8,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "adventure",
+        "image": "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=800&q=80",
+        "description": "High-altitude adventure with breathtaking landscapes, monasteries, and challenging treks."
+      },
+      {
+        "id": 26,
+        "title": "Paris Romantic Getaway",
+        "location": "Paris, France",
+        "region": "Europe",
+        "duration": "5 Days / 4 Nights",
+        "price": 89999,
+        "rating": 4.9,
+        "featured": true,
+        "category": "international",
+        "subCategory": "romantic",
+        "image": "https://images.unsplash.com/photo-1499856871940-a09627c6d7db?w=800&q=80",
+        "description": "Experience the city of love with Eiffel Tower visits, Seine river cruises, and gourmet dining."
+      },
+      {
+        "id": 27,
+        "title": "Bali Spiritual Retreat",
+        "location": "Ubud, Bali",
+        "region": "Southeast Asia",
+        "duration": "6 Days / 5 Nights",
+        "price": 45999,
+        "rating": 4.6,
+        "featured": false,
+        "category": "international",
+        "subCategory": "wellness",
+        "image": "https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=800&q=80",
+        "description": "Yoga, meditation, and traditional healing in the spiritual heart of Bali with lush rice terraces."
+      },
+      {
+        "id": 28,
+        "title": "Swiss Alpine Wonder",
+        "location": "Interlaken, Switzerland",
+        "region": "Europe",
+        "duration": "7 Days / 6 Nights",
+        "price": 125999,
+        "rating": 4.9,
+        "featured": true,
+        "category": "international",
+        "subCategory": "mountain",
+        "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=80",
+        "description": "Alpine adventures with train rides, snow activities, and stunning mountain views."
+      },
+      {
+        "id": 29,
+        "title": "Dubai Luxury Experience",
+        "location": "Dubai, UAE",
+        "region": "Middle East",
+        "duration": "5 Days / 4 Nights",
+        "price": 68999,
+        "rating": 4.7,
+        "featured": true,
+        "category": "international",
+        "subCategory": "luxury",
+        "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80",
+        "description": "Desert safaris, Burj Khalifa visits, and luxury shopping in the city of gold."
+      },
+      {
+        "id": 30,
+        "title": "Thai Island Hopping",
+        "location": "Phuket & Krabi, Thailand",
+        "region": "Southeast Asia",
+        "duration": "6 Days / 5 Nights",
+        "price": 38999,
+        "rating": 4.5,
+        "featured": false,
+        "category": "international",
+        "subCategory": "beach",
+        "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800&q=80",
+        "description": "Island tours, snorkeling, and beach relaxation in Thailand's most beautiful islands."
+      },
+      {
+        "id": 31,
+        "title": "Shimla Hill Station Delight",
+        "location": "Shimla, Himachal Pradesh",
+        "region": "North",
+        "duration": "4 Days / 3 Nights",
+        "price": 14999,
+        "rating": 4.4,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "mountain",
+        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800&q=80",
+        "description": "Colonial charm meets mountain beauty with toy train rides and scenic walks."
+      },
+      {
+        "id": 32,
+        "title": "Andaman Island Adventure",
+        "location": "Port Blair, Andaman",
+        "region": "South",
+        "duration": "5 Days / 4 Nights",
+        "price": 34999,
+        "rating": 4.8,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "beach",
+        "image": "https://images.unsplash.com/photo-1569949381669-ecf31b5f55db?w=800&q=80",
+        "description": "Crystal clear waters, water sports, and historical Cellular Jail visit."
+      },
+      {
+        "id": 33,
+        "title": "Rishikesh Yoga & Adventure",
+        "location": "Rishikesh, Uttarakhand",
+        "region": "North",
+        "duration": "3 Days / 2 Nights",
+        "price": 11999,
+        "rating": 4.3,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "adventure",
+        "image": "https://images.unsplash.com/photo-1594736797933-d0401ba94693?w=800&q=80",
+        "description": "Yoga by the Ganges, river rafting, and spiritual experiences in the yoga capital."
+      },
+      {
+        "id": 34,
+        "title": "Singapore City Tour",
+        "location": "Singapore",
+        "region": "Southeast Asia",
+        "duration": "4 Days / 3 Nights",
+        "price": 55999,
+        "rating": 4.6,
+        "featured": true,
+        "category": "international",
+        "subCategory": "family",
+        "image": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=800&q=80",
+        "description": "Sentosa Island, Gardens by the Bay, and Singapore Zoo for perfect family fun."
+      },
+      {
+        "id": 35,
+        "title": "Maldives Overwater Escape",
+        "location": "Male, Maldives",
+        "region": "Indian Ocean",
+        "duration": "5 Days / 4 Nights",
+        "price": 99999,
+        "rating": 4.9,
+        "featured": true,
+        "category": "international",
+        "subCategory": "luxury",
+        "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&q=80",
+        "description": "Private villas, snorkeling with manta rays, and sunset cruises in paradise."
+      },
+      {
+        "id": 36,
+        "title": "Darjeeling Tea Trails",
+        "location": "Darjeeling, West Bengal",
+        "region": "East",
+        "duration": "4 Days / 3 Nights",
+        "price": 17999,
+        "rating": 4.5,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "mountain",
+        "image": "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=800&q=80",
+        "description": "Toy train rides, tea plantation tours, and Himalayan sunrise views."
+      },
+      {
+        "id": 37,
+        "title": "Varanasi Spiritual Journey",
+        "location": "Varanasi, Uttar Pradesh",
+        "region": "North",
+        "duration": "3 Days / 2 Nights",
+        "price": 13999,
+        "rating": 4.4,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "spiritual",
+        "image": "https://images.unsplash.com/photo-1593693399766-35e22c8c2b27?w=800&q=80",
+        "description": "Ganga Aarti, temple visits, and spiritual awakening in the oldest living city."
+      },
+      {
+        "id": 38,
+        "title": "Mumbai City Exploration",
+        "location": "Mumbai, Maharashtra",
+        "region": "West",
+        "duration": "3 Days / 2 Nights",
+        "price": 16999,
+        "rating": 4.2,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "urban",
+        "image": "https://images.unsplash.com/photo-1596176530529-78163a4f7af2?w=800&q=80",
+        "description": "Gateway of India, Bollywood tour, and street food experience in Maximum City."
+      },
+      {
+        "id": 39,
+        "title": "Japan Cherry Blossom Tour",
+        "location": "Tokyo & Kyoto, Japan",
+        "region": "East Asia",
+        "duration": "8 Days / 7 Nights",
+        "price": 189999,
+        "rating": 4.9,
+        "featured": true,
+        "category": "international",
+        "subCategory": "cultural",
+        "image": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80",
+        "description": "Sakura season, bullet train experience, and traditional Japanese culture."
+      },
+      {
+        "id": 40,
+        "title": "New Zealand Adventure",
+        "location": "Queenstown, New Zealand",
+        "region": "Oceania",
+        "duration": "9 Days / 8 Nights",
+        "price": 219999,
+        "rating": 4.8,
+        "featured": true,
+        "category": "international",
+        "subCategory": "adventure",
+        "image": "https://images.unsplash.com/photo-1507699622108-4be3abd695ad?w=800&q=80",
+        "description": "Bungee jumping, Milford Sound cruise, and Lord of the Rings locations."
+      },
+      {
+        "id": 41,
+        "title": "Ooty Hill Station Retreat",
+        "location": "Ooty, Tamil Nadu",
+        "region": "South",
+        "duration": "3 Days / 2 Nights",
+        "price": 12999,
+        "rating": 4.3,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "mountain",
+        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800&q=80",
+        "description": "Botanical gardens, toy train, and tea estates in the Queen of Hill Stations."
+      },
+      {
+        "id": 42,
+        "title": "Puri Temple & Beach",
+        "location": "Puri, Odisha",
+        "region": "East",
+        "duration": "4 Days / 3 Nights",
+        "price": 15999,
+        "rating": 4.4,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "beach",
+        "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80",
+        "description": "Jagannath Temple visit and beach relaxation on the Bay of Bengal."
+      },
+      {
+        "id": 43,
+        "title": "Agra Taj Mahal Tour",
+        "location": "Agra, Uttar Pradesh",
+        "region": "North",
+        "duration": "2 Days / 1 Night",
+        "price": 8999,
+        "rating": 4.7,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "heritage",
+        "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=800&q=80",
+        "description": "Sunrise visit to Taj Mahal, Agra Fort, and local handicraft shopping."
+      },
+      {
+        "id": 44,
+        "title": "Turkey Cultural Fusion",
+        "location": "Istanbul & Cappadocia",
+        "region": "Middle East",
+        "duration": "7 Days / 6 Nights",
+        "price": 89999,
+        "rating": 4.7,
+        "featured": true,
+        "category": "international",
+        "subCategory": "cultural",
+        "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80",
+        "description": "Hot air balloon rides, Hagia Sophia, and Bosphorus cruise between continents."
+      },
+
+      {
+        "id": 45,
+        "title": "Magical Manali Retreat",
+        "location": "Manali, Himachal Pradesh",
+        "region": "North",
+        "duration": "5 Days / 4 Nights",
+        "price": 18999,
+        "rating": 4.8,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "mountain",
+        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800&q=80",
+        "description": "Experience the snow-capped mountains, adventure sports, and serene valleys of Manali with our curated package."
+      },
+      {
+        "id": 46,
+        "title": "Goa Beach Paradise",
+        "location": "Goa",
+        "region": "West",
+        "duration": "4 Days / 3 Nights",
+        "price": 15499,
+        "rating": 4.7,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "beach",
+        "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80",
+        "description": "Relax on pristine beaches, enjoy water sports, and explore the vibrant nightlife of Goa."
+      },
+      {
+        "id": 47,
+        "title": "Royal Rajasthan Tour",
+        "location": "Jaipur, Udaipur, Jodhpur",
+        "region": "East",
+        "duration": "7 Days / 6 Nights",
+        "price": 32999,
+        "rating": 4.9,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "heritage",
+        "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?w=800&q=80",
+        "description": "Immerse yourself in the royal heritage, magnificent forts, and colorful culture of Rajasthan."
+      },
+      {
+        "id": 48,
+        "title": "Dubai Luxury Experience",
+        "location": "Dubai, UAE",
+        "region": "International",
+        "duration": "5 Days / 4 Nights",
+        "price": 54999,
+        "rating": 4.7,
+        "featured": true,
+        "category": "international",
+        "subCategory": "city",
+        "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80",
+        "description": "Experience luxury shopping, iconic landmarks, and world-class entertainment in Dubai."
+      },
+      {
+        "id": 49,
+        "title": "Bali Island Getaway",
+        "location": "Bali, Indonesia",
+        "region": "International",
+        "duration": "6 Days / 5 Nights",
+        "price": 48999,
+        "rating": 4.8,
+        "featured": false,
+        "category": "international",
+        "subCategory": "island",
+        "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80",
+        "description": "Discover tropical beaches, ancient temples, and vibrant culture in the Island of Gods."
+      },
+      {
+        "id": 50,
+        "title": "Coorg Coffee Trails",
+        "location": "Coorg, Karnataka",
+        "region": "South",
+        "duration": "2 Days / 1 Night",
+        "price": 8999,
+        "rating": 4.5,
+        "featured": false,
+        "category": "weekend",
+        "subCategory": "nature",
+        "image": "https://images.unsplash.com/photo-1596328801938-166299d638df?w=800&q=80",
+        "description": "A quick recharge in the 'Scotland of India' amidst coffee plantations."
+      },
+      {
+        "id": 51,
+        "title": "Lonavala Monsoon Magic",
+        "location": "Lonavala, Maharashtra",
+        "region": "West",
+        "duration": "2 Days / 1 Night",
+        "price": 6999,
+        "rating": 4.4,
+        "featured": true,
+        "category": "weekend",
+        "subCategory": "nature",
+        "image": "https://images.unsplash.com/photo-1570275239925-4af0aa93a0dc?w=800&q=80",
+        "description": "The perfect weekend getaway from Mumbai or Pune, especially in the rains."
+      },
+      {
+        "id": 52,
+        "title": "Swiss Alps Dream",
+        "location": "Zurich, Switzerland",
+        "region": "International",
+        "duration": "7 Days / 6 Nights",
+        "price": 145999,
+        "rating": 5,
+        "featured": true,
+        "category": "international",
+        "subCategory": "mountain",
+        "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800&q=80",
+        "description": "Snow, chocolates, and the most breathtaking alps you will ever see."
+      },
+      {
+        "id": 53,
+        "title": "Rishikesh Rafting",
+        "location": "Rishikesh, Uttarakhand",
+        "region": "North",
+        "duration": "3 Days / 2 Nights",
+        "price": 12999,
+        "rating": 4.6,
+        "featured": false,
+        "category": "weekend",
+        "subCategory": "adventure",
+        "image": "https://images.unsplash.com/photo-1591523456860-23f2f8423f46?w=800&q=80",
+        "description": "Adventure awaits in the Yoga capital of the world."
+      },
+      {
+        "id": 54,
+        "title": "Munnar Hills & Tea",
+        "location": "Munnar, Kerala",
+        "region": "South",
+        "duration": "4 Days / 3 Nights",
+        "price": 16999,
+        "rating": 4.7,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "mountain",
+        "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800&q=80",
+        "description": "Breathtaking tea gardens, misty hills, and serene waterfalls in God's Own Country."
+      },
+      {
+        "id": 55,
+        "title": "Pondicherry French Vibes",
+        "location": "Pondicherry",
+        "region": "South",
+        "duration": "3 Days / 2 Nights",
+        "price": 12499,
+        "rating": 4.5,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "beach",
+        "image": "https://images.unsplash.com/photo-1582556369527-4639e3ec0493?w=800&q=80",
+        "description": "Explore the French Quarter, pristine beaches, and spiritual vibes of Auroville."
+      },
+      {
+        "id": 56,
+        "title": "Ooty - Queen of Hills",
+        "location": "Ooty, Tamil Nadu",
+        "region": "South",
+        "duration": "3 Days / 2 Nights",
+        "price": 11999,
+        "rating": 4.6,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "mountain",
+        "image": "https://images.unsplash.com/photo-1548691924-1185012e5246?w=800&q=80",
+        "description": "Ride the heritage toy train and enjoy the cool climate of the Nilgiris."
+      },
+      {
+        "id": 57,
+        "title": "Darjeeling Himalayan Special",
+        "location": "Darjeeling, West Bengal",
+        "region": "East",
+        "duration": "4 Days / 3 Nights",
+        "price": 13999,
+        "rating": 4.7,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "mountain",
+        "image": "https://images.unsplash.com/photo-1544634076-a90160bd7b92?w=800&q=80",
+        "description": "Witness the sunrise over Kanchenjunga and explore the world-famous tea gardens."
+      },
+      {
+        "id": 58,
+        "title": "Sikkim - Organic Kingdom",
+        "location": "Gangtok, Sikkim",
+        "region": "East",
+        "duration": "5 Days / 4 Nights",
+        "price": 20999,
+        "rating": 4.8,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "mountain",
+        "image": "https://images.unsplash.com/photo-1622306778401-205e4fa42c8d?w=800&q=80",
+        "description": "Explore pristine lakes, monasteries, and breathtaking landscapes."
+      },
+      {
+        "id": 59,
+        "title": "Kolkata Cultural Walk",
+        "location": "Kolkata, West Bengal",
+        "region": "East",
+        "duration": "3 Days / 2 Nights",
+        "price": 8999,
+        "rating": 4.4,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "heritage",
+        "image": "https://images.unsplash.com/photo-1558431382-27e30314225d?w=800&q=80",
+        "description": "Experience the City of Joy, with its colonial architecture, art, and food."
+      },
+      {
+        "id": 60,
+        "title": "Andaman Beach Bliss",
+        "location": "Havelock Island, Andaman",
+        "region": "South",
+        "duration": "6 Days / 5 Nights",
+        "price": 42999,
+        "rating": 4.9,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "beach",
+        "image": "https://images.unsplash.com/photo-1589979481223-deb8d3092588?w=800&q=80",
+        "description": "Turquoise waters, white sands, and vibrant coral reefs await you."
+      },
+      {
+        "id": 61,
+        "title": "Leh Ladakh Bike Expedition",
+        "location": "Leh, Ladakh",
+        "region": "North",
+        "duration": "8 Days / 7 Nights",
+        "price": 29999,
+        "rating": 4.9,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "adventure",
+        "image": "https://images.unsplash.com/photo-1580231523298-2953282b0e43?w=800&q=80",
+        "description": "The ultimate adventure trip through the highest motorable roads in the world."
+      },
+      {
+        "id": 62,
+        "title": "Agra & Taj Mahal",
+        "location": "Agra, Uttar Pradesh",
+        "region": "North",
+        "duration": "2 Days / 1 Night",
+        "price": 6999,
+        "rating": 4.6,
+        "featured": false,
+        "category": "domestic",
+        "subCategory": "heritage",
+        "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=800&q=80",
+        "description": "Witness the beauty of the Taj Mahal, one of the Seven Wonders of the World."
+      },
+      {
+        "id": 63,
+        "title": "Rann of Kutch - White Desert",
+        "location": "Kutch, Gujarat",
+        "region": "West",
+        "duration": "4 Days / 3 Nights",
+        "price": 18499,
+        "rating": 4.7,
+        "featured": true,
+        "category": "domestic",
+        "subCategory": "desert",
+        "image": "https://images.unsplash.com/photo-1549643666-419f9f8e42f9?w=800&q=80",
+        "description": "Experience the surreal white salt desert and the vibrant Rann Utsav."
+      }
+    ],
+    "gallery": [
+      {
+        "id": 1,
+        "year": 2026,
+        "title": "New Year in Paris",
+        "image": "https://images.unsplash.com/photo-1499856871940-a09627c6d7db?w=800&q=80"
+      },
+      {
+        "id": 2,
+        "year": 2025,
+        "title": "Summer in Santorini",
+        "image": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800&q=80"
+      },
+      {
+        "id": 3,
+        "year": 2024,
+        "title": "Autumn in Kyoto",
+        "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80"
+      },
+      {
+        "id": 4,
+        "year": 2026,
+        "title": "Winter in Switzerland",
+        "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=80"
+      },
+      {
+        "id": 5,
+        "year": 2025,
+        "title": "Spring in Amsterdam",
+        "image": "https://images.unsplash.com/photo-1512476446317-8e6c4c3bf0e1?w=800&q=80"
+      },
+      {
+        "id": 6,
+        "year": 2024,
+        "title": "Monsoon in Goa",
+        "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80"
+      },
+      {
+        "id": 7,
+        "year": 2026,
+        "title": "Northern Lights in Iceland",
+        "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&q=80"
+      },
+      {
+        "id": 8,
+        "year": 2025,
+        "title": "Cherry Blossoms in Tokyo",
+        "image": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80"
+      },
+      {
+        "id": 9,
+        "year": 2024,
+        "title": "Desert Safari in Dubai",
+        "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80"
+      },
+      {
+        "id": 10,
+        "year": 2026,
+        "title": "Beach Holiday in Maldives",
+        "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&q=80"
+      },
+      {
+        "id": 11,
+        "year": 2025,
+        "title": "Cultural Tour in Rajasthan",
+        "image": "https://images.unsplash.com/photo-1524307875964-4c93d5c97229?w=800&q=80"
+      },
+      {
+        "id": 12,
+        "year": 2024,
+        "title": "Mountain Trek in Nepal",
+        "image": "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=800&q=80"
+      },
+      {
+        "id": 13,
+        "year": 2026,
+        "title": "Wine Tour in Tuscany",
+        "image": "https://images.unsplash.com/photo-1531934788018-04c3cd417b80?w=800&q=80"
+      },
+      {
+        "id": 14,
+        "year": 2025,
+        "title": "City Break in New York",
+        "image": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80"
+      },
+      {
+        "id": 15,
+        "year": 2024,
+        "title": "Wildlife in South Africa",
+        "image": "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80"
+      },
+      {
+        "id": 16,
+        "year": 2026,
+        "title": "Island Hopping in Greece",
+        "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800&q=80"
+      },
+      {
+        "id": 17,
+        "year": 2025,
+        "title": "Temple Tour in Cambodia",
+        "image": "https://images.unsplash.com/photo-1552465011-b4e30bf7349d?w=800&q=80"
+      },
+      {
+        "id": 18,
+        "year": 2024,
+        "title": "Road Trip in Australia",
+        "image": "https://images.unsplash.com/photo-1506970845872-504d6b2d49e8?w=800&q=80"
+      },
+      {
+        "id": 19,
+        "year": 2026,
+        "title": "Skiing in Canada",
+        "image": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?w=800&q=80"
+      },
+      {
+        "id": 20,
+        "year": 2025,
+        "title": "Carnival in Brazil",
+        "image": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&q=80"
+      },
+      {
+        "id": 21,
+        "year": 2024,
+        "title": "Hot Springs in Japan",
+        "image": "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&q=80"
+      },
+      {
+        "id": 22,
+        "year": 2026,
+        "title": "Cruise in Norway",
+        "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&q=80"
+      },
+      {
+        "id": 23,
+        "year": 2025,
+        "title": "Backwaters of Kerala",
+        "image": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=800&q=80"
+      },
+      {
+        "id": 24,
+        "year": 2024,
+        "title": "Pyramids of Egypt",
+        "image": "https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?w=800&q=80"
+      },
+      {
+        "id": 25,
+        "year": 2026,
+        "title": "Festival in Thailand",
+        "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800&q=80"
+      },
+
+      {
+        "id": 26,
+        "year": 2026,
+        "title": "New Year in Paris",
+        "image": "https://images.unsplash.com/photo-1499856871940-a09627c6d7db?w=800&q=80"
+      },
+      {
+        "id": 27,
+        "year": 2026,
+        "title": "Maldives Summer",
+        "image": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=800&q=80"
+      },
+      {
+        "id": 28,
+        "year": 2025,
+        "title": "Himalayan Trek",
+        "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80"
+      },
+      {
+        "id": 29,
+        "year": 2025,
+        "title": "Goa Carnival",
+        "image": "https://images.unsplash.com/photo-1590766940555-1f49a71a5cbf?w=800&q=80"
+      },
+      {
+        "id": 30,
+        "year": 2024,
+        "title": "Kyoto Cherry Blossoms",
+        "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80"
+      },
+      {
+        "id": 31,
+        "year": 2024,
+        "title": "African Safari",
+        "image": "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80"
+      },
+      {
+        "id": 32,
+        "year": 2023,
+        "title": "Australian Outback",
+        "image": "https://images.unsplash.com/photo-1529108190281-9a4f620bc2d8?w=800&q=80"
+      },
+      {
+        "id": 33,
+        "year": 2023,
+        "title": "Dubai Shopping Fest",
+        "image": "https://images.unsplash.com/photo-1518684079-3c830dcef090?w=800&q=80"
+      },
+      {
+        "id": 34,
+        "year": 2022,
+        "title": "Ladakh Bike Trip",
+        "image": "https://images.unsplash.com/photo-1580231523298-2953282b0e43?w=800&q=80"
+      }
+    ],
+    "blogs": [
+      {
+        "id": 1,
+        "title": "Top 10 Hidden Gems in India",
+        "author": "Rahul Verma",
+        "date": "2026-01-10",
+        "summary": "Discover the unexplored beauty of India with our list of top 10 hidden gems.",
+        "image": "https://images.unsplash.com/photo-1587135941948-670b381f08ce?w=800&q=80",
+        "content": "Full article content about India's hidden destinations..."
+      },
+      {
+        "id": 2,
+        "title": "Best Street Food in Bangkok",
+        "author": "Somsak Chen",
+        "date": "2026-01-15",
+        "summary": "A culinary journey through Bangkok's vibrant street food scene.",
+        "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800&q=80",
+        "content": "Full article content about Bangkok street food..."
+      },
+      {
+        "id": 3,
+        "title": "Northern Lights in Norway",
+        "author": "Erik Johansen",
+        "date": "2026-01-12",
+        "summary": "Complete guide to witnessing the magical Aurora Borealis.",
+        "image": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78?w=800&q=80",
+        "content": "Full article content about Northern Lights..."
+      },
+      {
+        "id": 4,
+        "title": "Japanese Cherry Blossom Season",
+        "author": "Yuki Tanaka",
+        "date": "2026-02-20",
+        "summary": "When and where to see sakura in full bloom across Japan.",
+        "image": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80",
+        "content": "Full article content about cherry blossoms..."
+      },
+      {
+        "id": 5,
+        "title": "African Safari Adventures",
+        "author": "Kwame Osei",
+        "date": "2026-01-18",
+        "summary": "Experience wildlife in Kenya's Masai Mara National Reserve.",
+        "image": "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80",
+        "content": "Full article content about African safari..."
+      },
+      {
+        "id": 6,
+        "title": "Italian Coastal Villages",
+        "author": "Marco Rossi",
+        "date": "2026-03-05",
+        "summary": "Discover the colorful cliffside villages of Cinque Terre.",
+        "image": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=800&q=80",
+        "content": "Full article content about Italian villages..."
+      },
+      {
+        "id": 7,
+        "title": "Mountain Trekking in Nepal",
+        "author": "Sherpa Dorje",
+        "date": "2026-02-10",
+        "summary": "Essential guide to trekking the Himalayas.",
+        "image": "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=800&q=80",
+        "content": "Full article content about trekking in Nepal..."
+      },
+      {
+        "id": 8,
+        "title": "Brazilian Amazon Rainforest",
+        "author": "Carlos Silva",
+        "date": "2026-01-25",
+        "summary": "Exploring the world's largest tropical rainforest.",
+        "image": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80",
+        "content": "Full article content about Amazon rainforest..."
+      },
+      {
+        "id": 9,
+        "title": "Egyptian Pyramids History",
+        "author": "Ahmed Hassan",
+        "date": "2026-02-15",
+        "summary": "Unraveling the mysteries of ancient Egyptian architecture.",
+        "image": "https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?w=800&q=80",
+        "content": "Full article content about Egyptian pyramids..."
+      },
+      {
+        "id": 10,
+        "title": "Australian Great Barrier Reef",
+        "author": "Olivia Taylor",
+        "date": "2026-03-01",
+        "summary": "Diving into the world's largest coral reef system.",
+        "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80",
+        "content": "Full article content about Great Barrier Reef..."
+      },
+      {
+        "id": 11,
+        "title": "Greek Island Hopping Guide",
+        "author": "Nikos Papadopoulos",
+        "date": "2026-04-10",
+        "summary": "How to explore the beautiful Greek islands.",
+        "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800&q=80",
+        "content": "Full article content about Greek islands..."
+      },
+      {
+        "id": 12,
+        "title": "Canadian Rockies National Parks",
+        "author": "Michael Brown",
+        "date": "2026-05-20",
+        "summary": "Exploring Banff and Jasper National Parks.",
+        "image": "https://images.unsplash.com/photo-1503614472-8c93d56e92ce?w=800&q=80",
+        "content": "Full article content about Canadian Rockies..."
+      },
+      {
+        "id": 13,
+        "title": "French Vineyard Tours",
+        "author": "Isabelle Moreau",
+        "date": "2026-06-15",
+        "summary": "Wine tasting in the Bordeaux region of France.",
+        "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
+        "content": "Full article content about French vineyards..."
+      },
+      {
+        "id": 14,
+        "title": "Dubai Modern Architecture",
+        "author": "Ali Al-Farsi",
+        "date": "2026-01-30",
+        "summary": "Marvel at Dubai's futuristic skyline and buildings.",
+        "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80",
+        "content": "Full article content about Dubai architecture..."
+      },
+      {
+        "id": 15,
+        "title": "Bali Spiritual Retreats",
+        "author": "Putu Widi",
+        "date": "2026-02-28",
+        "summary": "Finding peace and spirituality in Bali's temples.",
+        "image": "https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=800&q=80",
+        "content": "Full article content about Bali spirituality..."
+      },
+      {
+        "id": 16,
+        "title": "New York City Attractions",
+        "author": "Jessica Miller",
+        "date": "2026-03-25",
+        "summary": "Must-see landmarks in the Big Apple.",
+        "image": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80",
+        "content": "Full article content about NYC attractions..."
+      },
+      {
+        "id": 17,
+        "title": "Swiss Alpine Train Journeys",
+        "author": "Hans Müller",
+        "date": "2026-04-05",
+        "summary": "Scenic train rides through the Swiss Alps.",
+        "image": "https://images.unsplash.com/photo-1529655683826-aba9b3e77383?w=800&q=80",
+        "content": "Full article content about Swiss trains..."
+      },
+      {
+        "id": 18,
+        "title": "Moroccan Desert Tours",
+        "author": "Fatima Zahra",
+        "date": "2026-05-12",
+        "summary": "Camel trekking and camping in the Sahara Desert.",
+        "image": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=800&q=80",
+        "content": "Full article content about Moroccan desert..."
+      },
+      {
+        "id": 19,
+        "title": "Turkish Bazaars and Markets",
+        "author": "Mehmet Yılmaz",
+        "date": "2026-06-08",
+        "summary": "Shopping in Istanbul's Grand Bazaar.",
+        "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80",
+        "content": "Full article content about Turkish markets..."
+      },
+      {
+        "id": 20,
+        "title": "Mexican Ancient Ruins",
+        "author": "Carlos Mendoza",
+        "date": "2026-07-19",
+        "summary": "Exploring Mayan and Aztec archaeological sites.",
+        "image": "https://images.unsplash.com/photo-1518638150340-f706e86654de?w=800&q=80",
+        "content": "Full article content about Mexican ruins..."
+      },
+      {
+        "id": 21,
+        "title": "South African Wine Regions",
+        "author": "Lerato Nkosi",
+        "date": "2026-08-22",
+        "summary": "Wine tasting in Stellenbosch and Franschhoek.",
+        "image": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=800&q=80",
+        "content": "Full article content about South African wine..."
+      },
+      {
+        "id": 22,
+        "title": "Russian Winter Palaces",
+        "author": "Ivan Petrov",
+        "date": "2026-09-14",
+        "summary": "Visiting St. Petersburg's historic palaces.",
+        "image": "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
+        "content": "Full article content about Russian palaces..."
+      },
+      {
+        "id": 23,
+        "title": "Cambodian Temple Exploration",
+        "author": "Sokha Chan",
+        "date": "2026-10-05",
+        "summary": "Discovering the ancient temples of Angkor Wat.",
+        "image": "https://images.unsplash.com/photo-1552465011-b4e30bf7349d?w=800&q=80",
+        "content": "Full article content about Cambodian temples..."
+      },
+      {
+        "id": 24,
+        "title": "Portuguese Coastal Towns",
+        "author": "João Santos",
+        "date": "2026-11-18",
+        "summary": "Charming fishing villages along Portugal's coast.",
+        "image": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?w=800&q=80",
+        "content": "Full article content about Portuguese coast..."
+      },
+      {
+        "id": 25,
+        "title": "Korean Street Fashion Trends",
+        "author": "Ji-min Park",
+        "date": "2026-12-03",
+        "summary": "Exploring Seoul's vibrant fashion districts.",
+        "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+        "content": "Full article content about Korean fashion..."
+      }
+    ],
+    "enquiries": [],
+    "categories": [
+      {
+        "id": 1,
+        "name": "Weekend",
+        "description": "Quick getaways",
+        "image": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=800&q=80",
+        "packageCount": 12
+      },
+      {
+        "id": 2,
+        "name": "Beach",
+        "description": "Sun, sand and sea vacations",
+        "image": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800&q=80",
+        "packageCount": 18
+      },
+      {
+        "id": 3,
+        "name": "Mountain",
+        "description": "Hill stations and trekking",
+        "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80",
+        "packageCount": 22
+      },
+      {
+        "id": 4,
+        "name": "Cultural",
+        "description": "Heritage and traditional tours",
+        "image": "https://images.unsplash.com/photo-1524307875964-4c93d5c97229?w=800&q=80",
+        "packageCount": 15
+      },
+      {
+        "id": 5,
+        "name": "Adventure",
+        "description": "Thrilling and adventurous trips",
+        "image": "https://images.unsplash.com/photo-1536152471326-642d726892f4?w=800&q=80",
+        "packageCount": 20
+      },
+      {
+        "id": 6,
+        "name": "Luxury",
+        "description": "Premium and lavish experiences",
+        "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80",
+        "packageCount": 10
+      },
+      {
+        "id": 7,
+        "name": "Family",
+        "description": "Kid-friendly vacations",
+        "image": "https://images.unsplash.com/photo-1546436836-07bfe9ee8b8c?w=800&q=80",
+        "packageCount": 16
+      },
+      {
+        "id": 8,
+        "name": "Romantic",
+        "description": "Couples and honeymoon packages",
+        "image": "https://images.unsplash.com/photo-1519677100203-5c99773c7f28?w=800&q=80",
+        "packageCount": 14
+      },
+      {
+        "id": 9,
+        "name": "Spiritual",
+        "description": "Pilgrimage and meditation retreats",
+        "image": "https://images.unsplash.com/photo-1593693399766-35e22c8c2b27?w=800&q=80",
+        "packageCount": 8
+      },
+      {
+        "id": 10,
+        "name": "Wildlife",
+        "description": "Safari and animal encounters",
+        "image": "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&q=80",
+        "packageCount": 9
+      },
+      {
+        "id": 11,
+        "name": "Backwaters",
+        "description": "Houseboat and lake tours",
+        "image": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=800&q=80",
+        "packageCount": 7
+      },
+      {
+        "id": 12,
+        "name": "Desert",
+        "description": "Sand dunes and camel safaris",
+        "image": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=800&q=80",
+        "packageCount": 6
+      },
+      {
+        "id": 13,
+        "name": "Wellness",
+        "description": "Yoga and health retreats",
+        "image": "https://images.unsplash.com/photo-1594736797933-d0401ba94693?w=800&q=80",
+        "packageCount": 11
+      },
+      {
+        "id": 14,
+        "name": "Historical",
+        "description": "Ancient monuments and ruins",
+        "image": "https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?w=800&q=80",
+        "packageCount": 13
+      },
+      {
+        "id": 15,
+        "name": "Cruise",
+        "description": "Ship and boat journeys",
+        "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80",
+        "packageCount": 5
+      },
+      {
+        "id": 16,
+        "name": "Urban",
+        "description": "City exploration and nightlife",
+        "image": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80",
+        "packageCount": 17
+      },
+      {
+        "id": 17,
+        "name": "Island",
+        "description": "Tropical island getaways",
+        "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&q=80",
+        "packageCount": 12
+      },
+      {
+        "id": 18,
+        "name": "Skiing",
+        "description": "Winter sports and snow adventures",
+        "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=80",
+        "packageCount": 8
+      },
+      {
+        "id": 19,
+        "name": "Road Trip",
+        "description": "Self-drive and scenic routes",
+        "image": "https://images.unsplash.com/photo-1542224556-7d76b59c2f01?w=800&q=80",
+        "packageCount": 14
+      },
+      {
+        "id": 20,
+        "name": "Food Tour",
+        "description": "Culinary experiences and tasting",
+        "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800&q=80",
+        "packageCount": 10
+      },
+      {
+        "id": 21,
+        "name": "Festival",
+        "description": "Cultural events and celebrations",
+        "image": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&q=80",
+        "packageCount": 9
+      },
+      {
+        "id": 22,
+        "name": "Photography",
+        "description": "Scenic spots for photography",
+        "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&q=80",
+        "packageCount": 7
+      },
+      {
+        "id": 23,
+        "name": "Budget",
+        "description": "Affordable travel options",
+        "image": "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=800&q=80",
+        "packageCount": 25
+      },
+      {
+        "id": 24,
+        "name": "Business",
+        "description": "Corporate travel and meetings",
+        "image": "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=800&q=80",
+        "packageCount": 6
+      },
+      {
+        "id": 25,
+        "name": "Educational",
+        "description": "Learning and study tours",
+        "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80",
+        "packageCount": 8
+      },
+
+      {
+        "id": 26,
+        "name": "Weekend",
+        "description": "Quick getaways",
+        "image": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=800&q=80",
+        "packageCount": 12
+      },
+      {
+        "id": 27,
+        "name": "Domestic",
+        "description": "Explore India",
+        "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=800&q=80",
+        "packageCount": 24
+      },
+      {
+        "id": 28,
+        "name": "International",
+        "description": "World Tour",
+        "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80",
+        "packageCount": 18
+      }
+    ],
+    "bookings": [
+      {
+        "id": 1768741322394,
+        "packageId": 1,
+        "packageTitle": "Magical Manali Retreat",
+        "firstName": "Farhan",
+        "lastName": "Anasari",
+        "email": "rifhan786@gmaill.com",
+        "phone": "9919361544",
+        "date": "2026-01-24",
+        "travelers": "4",
+        "cardNumber": "",
+        "expiry": "",
+        "cvv": "",
+        "totalAmount": 75996,
+        "bookingDate": "2026-01-18T13:02:02.394Z",
+        "status": "Confirmed"
+      },
+      {
+        "id": 1768741325854,
+        "packageId": 1,
+        "packageTitle": "Magical Manali Retreat",
+        "firstName": "Farhan",
+        "lastName": "Anasari",
+        "email": "rifhan786@gmaill.com",
+        "phone": "9919361544",
+        "date": "2026-01-24",
+        "travelers": "4",
+        "cardNumber": "",
+        "expiry": "",
+        "cvv": "",
+        "totalAmount": 75996,
+        "bookingDate": "2026-01-18T13:02:05.854Z",
+        "status": "Confirmed"
+      }
+    ]
+  }
